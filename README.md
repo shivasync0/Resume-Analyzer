@@ -1,23 +1,33 @@
-# 💼 AI Resume Analyzer
+# ✨ AI Resume Analyzer Pro
 
-AI Resume Analyzer is an intelligent, professional web application designed to help candidates optimize their resumes for Applicant Tracking Systems (ATS) and specific job descriptions. Powered by advanced AI (Groq API), this tool provides actionable feedback, strategic insights, and tailored interview questions to enhance career opportunities.
+An intelligent and professional Resume Analyzer built using Python and Streamlit.
+This tool helps users upload resumes and get quick AI-driven insights such as keyword matching, resume scoring, skills extraction, and personalized feedback for improving job applications.
 
-## ✨ Features
+---
 
-- **Document Parsing**: Seamlessly extract text from PDF and DOCX resume files.
-- **AI-Powered Analysis**: Generates a detailed "Role Alignment Score" and ATS compatibility percentage based on the provided job description.
-- **Strategic Insights & Feedback**: Identifies missing skills, proposes optimization opportunities, and offers refined bullet points for maximum impact.
-- **Interview Preparation**: Synthesizes custom behavioral and technical interview questions based on the candidate's active profile and job context.
-- **History Dashboard**: Automatically saves processed documents to a built-in database to track progress and past scores.
-- **Modern UI/UX**: Clean, professional interface built with Streamlit and Plotly for interactive data visualization.
+## 🚀 Features
+
+- **Upload Resume**: Supports PDF and DOCX formats.
+- **AI-Powered Analysis**: Extracts text and analyzes resume content using Groq AI models.
+- **Scoring System**: Generates an ATS compatibility and overall resume score.
+- **Skill Extraction & Matching**: Identifies missing skills based on the target job description.
+- **Suggestions for Improvement**: Provides actionable feedback to optimize bullets and content.
+- **Interview Prep**: Synthesizes behavioral and technical questions based on the candidate's profile.
+- **Modern UI**: Clean, premium, and interactive interface built with Streamlit and Plotly.
+
+---
 
 ## 🛠️ Tech Stack
 
-- **Frontend & UI**: [Streamlit](https://streamlit.io/), [Plotly](https://plotly.com/)
-- **Backend**: Python
-- **AI Engine**: [Groq API](https://groq.com/)
-- **Document Processing**: `PyPDF2`, `python-docx`
-- **Database**: SQLite (Mocked as MongoDB collections)
+- **Frontend**: Streamlit
+- **Backend**: Python, SQLite
+- **AI Engine**: Groq API (`gemma2-9b-it`)
+- **Libraries**:
+  - `python-docx` / `PyPDF2` for text extraction
+  - `plotly` for data visualization
+  - `pandas` for dashboard data management
+
+---
 
 ## 🚀 Setup Instructions
 
@@ -50,3 +60,11 @@ Start the Streamlit application:
 streamlit run app.py
 ```
 *The app will automatically open in your default browser at `http://localhost:8501`.*
+
+## 💡 How It Works
+
+1. **User uploads a resume** and pastes a target job description.
+2. **System extracts text** from the provided file.
+3. **AI models analyze** the text to map skills, experience, and structure.
+4. **Resume is compared** against the job description to calculate an alignment score.
+5. **Dashboard presents insights**, improvements, and generated interview questions.
